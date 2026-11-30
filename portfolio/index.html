@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Angelie Rose K. Caro | BSIT Student &amp; OJT Applicant</title>
+  <meta name="description" content="Portfolio of Angelie Rose K. Caro, fourth-year BSIT student at WVSU Lambunao, built with HTML5, CSS3 and vanilla JavaScript.">
+  <meta name="author" content="Angelie Rose K. Caro">
+  <meta name="theme-color" content="#0b6b6a">
+  <meta property="og:title" content="Angelie Rose K. Caro | Portfolio">
+  <meta property="og:description" content="BSIT student, team leader and OJT applicant. Web projects built with HTML, CSS, JavaScript, PHP and MySQL.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/profile.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Apply saved theme before paint to avoid a flash */
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#home" aria-label="Angelie Caro, back to top">Angelie<span>.C</span></a>
+
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav" class="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#showcase">Showcase</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn" id="themeToggle" aria-label="Switch to dark theme" title="Toggle theme">&#9790;</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ABOUT / HERO -->
+    <section id="about" class="hero" aria-labelledby="hero-title">
+      <div class="hero-photo reveal">
+        <img class="avatar" src="assets/profile.jpg" width="361" height="361" alt="Portrait of Angelie Rose K. Caro">
+      </div>
+      <div class="hero-text reveal">
+        <p class="eyebrow">Hello, I’m</p>
+        <h1 id="hero-title">Angelie Rose K. Caro</h1>
+        <p class="title-line"><span id="typed" data-words="BSIT Student|Team Leader|OJT Applicant|Aspiring Web Developer">BSIT Student</span></p>
+        <p>I’m a fourth-year Information Technology student at West Visayas State University – Lambunao Campus. I led my team through the TrendLot thesis, from planning and system development to documentation and a successful defense.</p>
+        <p><strong>Career goal:</strong> to complete my On-the-Job Training at Dr. Ricardo Y. Ladrido Memorial Hospital, apply what I have learned, and contribute positively to the organization’s daily operations.</p>
+        <p class="cta">
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </p>
+        <ul class="social" aria-label="Social profiles">
+          <li><a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="mailto:angelierosecaro20@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" aria-labelledby="skills-title">
+      <header class="section-head reveal">
+        <p class="eyebrow">What I work with</p>
+        <h2 id="skills-title">Technical Skills</h2>
+      </header>
+      <div class="grid skills-grid">
+        <article class="card reveal">
+          <h3><span class="ico" aria-hidden="true">&lt;/&gt;</span> Front-end</h3>
+          <ul class="badges"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3><span class="ico" aria-hidden="true">&#9881;</span> Back-end</h3>
+          <ul class="badges"><li>PHP</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3><span class="ico" aria-hidden="true">&#9638;</span> Database</h3>
+          <ul class="badges"><li>MySQL</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3><span class="ico" aria-hidden="true">&#9095;</span> Tools</h3>
+          <ul class="badges"><li>Git &amp; GitHub</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3><span class="ico" aria-hidden="true">&#9998;</span> Productivity Tools</h3>
+          <ul class="badges"><li>MS Word</li><li>MS Excel</li><li>MS PowerPoint</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3><span class="ico" aria-hidden="true">&#8644;</span> Networking</h3>
+          <ul class="badges"><li>LAN Setup</li><li>Network Cabling</li><li>Troubleshooting</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3><span class="ico" aria-hidden="true">&#9733;</span> Multimedia</h3>
+          <ul class="badges"><li>Canva</li><li>Video Editing</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" aria-labelledby="projects-title">
+      <header class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="projects-title">Featured Projects</h2>
+      </header>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects by category">
+        <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="thesis" aria-pressed="false">Thesis</button>
+        <button class="filter" data-filter="academic" aria-pressed="false">Academic</button>
+        <button class="filter" data-filter="personal" aria-pressed="false">Personal</button>
+      </div>
+
+      <div class="grid projects-grid" id="projectGrid">
+        <article class="card project" data-category="thesis">
+          <img class="shot" src="assets/project1.jpg" width="418" height="240" loading="lazy" alt="TrendLot login screen">
+          <div class="project-body">
+            <span class="tag-cat">Thesis</span>
+            <h3>TrendLot: Real Estate Price Forecasting System</h3>
+            <p>A web-based real estate system that forecasts property prices through analytics and automates agent commissions for Cabardo Realty. I served as Team Leader and Research Documentation Head. Thesis successfully defended.</p>
+            <ul class="badges"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul>
+            <p class="links">
+              <a class="btn small" href="https://github.com/YOUR-GITHUB-USERNAME/trendlot" target="_blank" rel="noopener noreferrer">GitHub source</a>
+              <a class="btn small ghost" href="https://YOUR-GITHUB-USERNAME.github.io/trendlot/" target="_blank" rel="noopener noreferrer">Live demo</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="card project" data-category="academic">
+          <img class="shot" src="assets/project2.jpg" width="419" height="240" loading="lazy" alt="AquaServe customer dashboard">
+          <div class="project-body">
+            <span class="tag-cat">Academic</span>
+            <h3>AquaServe: Online Water Refilling System</h3>
+            <p>A web system that lets customers order water refilling services online, with order history and rewards.</p>
+            <ul class="badges"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul>
+            <p class="links">
+              <a class="btn small" href="https://github.com/YOUR-GITHUB-USERNAME/aquaserve" target="_blank" rel="noopener noreferrer">GitHub source</a>
+              <a class="btn small ghost" href="https://YOUR-GITHUB-USERNAME.github.io/aquaserve/" target="_blank" rel="noopener noreferrer">Live demo</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="card project" data-category="personal">
+          <img class="shot" src="assets/project3.jpg" width="836" height="468" loading="lazy" alt="Art commission website homepage with gallery and pricing">
+          <div class="project-body">
+            <span class="tag-cat">Personal</span>
+            <h3>InkBloom: Art Commission Website</h3>
+            <p>A sample website where clients browse an artist's gallery, view commission pricing and request custom illustrations online.</p>
+            <ul class="badges"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <p class="links">
+              <a class="btn small" href="https://github.com/YOUR-GITHUB-USERNAME/inkbloom" target="_blank" rel="noopener noreferrer">GitHub source</a>
+              <a class="btn small ghost" href="https://YOUR-GITHUB-USERNAME.github.io/inkbloom/" target="_blank" rel="noopener noreferrer">Live demo</a>
+            </p>
+          </div>
+        </article>
+      </div>
+      <p class="empty hidden" id="emptyMsg">No projects in this category yet.</p>
+    </section>
+
+    <!-- OPEN SOURCE & CAPSTONE SHOWCASE -->
+    <section id="showcase" aria-labelledby="showcase-title">
+      <header class="section-head reveal">
+        <p class="eyebrow">Course highlights</p>
+        <h2 id="showcase-title">Open Source &amp; Capstone Showcase</h2>
+      </header>
+      <div class="grid">
+        <article class="card accent reveal">
+          <h3>Capstone Thesis: TrendLot</h3>
+          <p>Led and coordinated team members on tasks, updates and deadlines until the research and system development were completed and defended.</p>
+          <p class="links"><a class="btn small ghost" href="https://github.com/YOUR-GITHUB-USERNAME/trendlot" target="_blank" rel="noopener noreferrer">View repository</a></p>
+        </article>
+        <article class="card accent reveal">
+          <h3>CIT 240: Open Source Programming</h3>
+          <p>Built and published this portfolio as my final capstone for the course, using semantic HTML5, responsive CSS and vanilla JavaScript, version-controlled with Git and hosted on GitHub Pages.</p>
+          <p class="links"><a class="btn small ghost" href="https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPO-NAME" target="_blank" rel="noopener noreferrer">View repository</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="contact-box reveal">
+        <p class="eyebrow">Let’s talk</p>
+        <h2 id="contact-title">Get In Touch</h2>
+        <p>I’m open to OJT opportunities. Feel free to reach out.</p>
+        <p><a class="btn" href="mailto:angelierosecaro20@gmail.com">angelierosecaro20@gmail.com</a></p>
+        <address>Lambunao, Iloilo, Philippines</address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="social" aria-label="Footer social links">
+      <li><a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="mailto:angelierosecaro20@gmail.com">Email</a></li>
+    </ul>
+    <p>© <span id="year">2026</span> Angelie Rose K. Caro. All rights reserved.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top" hidden>&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
